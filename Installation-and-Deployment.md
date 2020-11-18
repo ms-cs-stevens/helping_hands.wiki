@@ -10,10 +10,17 @@
 #### Running the app on local
 1. `yarn start` or `npm start`
 
-### Deployment: 
-
+### Branching Strategy
 1. Create a branch from `master`.
-2. Do your work and create a pull request pointing to `staging` branch.
-3. Get it approved by at least 2 team members.
-4. Merge it to staging after approval.
-5. Your work will automatically get deployed to https://helping-hands-1.herokuapp.com/
+2. Do your work and create a pull request pointing to the `master` branch.
+3. Whenever you get conflicts on your pull request, use `git rebase` to rebase and fix your conflicts with master & DO NOT USE `git merge`
+4. Get it approved by at least 2 team members.
+
+### Deployment: 
+1. Once your work is approved, merge your code to the `staging` branch by following these steps:
+* git checkout staging
+* git pull origin staging
+* git merge "YOUR_BRANCH_NAME"
+* git push
+
+2. Once pushed, your changes will automatically get deployed to https://helping-hands-1.herokuapp.com/
