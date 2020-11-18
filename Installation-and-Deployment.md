@@ -17,6 +17,9 @@
 4. Get it approved by at least 2 team members.
 
 ### Deployment: 
+
+#### Our web application will always point to the `staging` branch, here we will do our testing and everything. Once it has been tested and approved, PR will be merged to the `master` branch.
+
 1. Once your work is approved, merge your code to the `staging` branch by following these steps:
 * git checkout staging
 * git pull origin staging
