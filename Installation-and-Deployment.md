@@ -7,6 +7,8 @@
 #### Setting up the installation
 1. `yarn install` or `npm install`
 
+### Create a file with the exact name `variables.env` and copy the contents for `variables.env.sample` in the newly created file
+
 #### Running the app on local
 1. `yarn start` or `npm start`
 
