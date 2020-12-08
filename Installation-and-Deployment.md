@@ -12,9 +12,6 @@
 #### Running the app on local
 1. `yarn start` or `npm start`
 
-#### Watching the logs
-1. `yarn serve` or `npm run serve`
-
 ### Branching Strategy
 1. Create a branch from `master`.
 2. Do your work and create a pull request pointing to the `master` branch.
