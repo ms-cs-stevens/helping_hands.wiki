@@ -1,10 +1,10 @@
 # Welcome to the helping_hands wiki!
 
-## Please follow the following steps for installation and deployment to heroku.
+## Please follow the following steps for installation and creating dummy data
 
-### Installation
+## Installation
 
-### Create a file with the exact name `variables.env` and copy the contents for `variables.env.sample` in the newly created file
+### Create a file with the exact name `variables.env` and copy the contents from `variables.env.sample` in the newly created file
 
 #### Setting up the installation
 1. `yarn install` or `npm install`
