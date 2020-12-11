@@ -4,8 +4,7 @@
 
 ## Installation
 
-### Create a file with the exact name `variables.env` and copy the contents from `variables.sample.env` in the newly created file or 
-just rename the `variables.sample.env` file to `variable.env`
+### Create a file with the exact name `variables.env` and copy the contents from `variables.sample.env` in the newly created file or just rename the `variables.sample.env` file to `variable.env`
 
 #### Setting up the installation
 1. `yarn install` or `npm install`
