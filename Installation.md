@@ -6,6 +6,8 @@
 
 ### Create a file with the exact name `variables.env` and copy the contents from `variables.sample.env` in the newly created file or just rename the `variables.sample.env` file to `variable.env`
 
+Make sure you have MongoDB installed on your system and it's running.
+
 #### Setting up the installation
 1. `yarn install` or `npm install`
 
